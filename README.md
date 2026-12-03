@@ -14,6 +14,7 @@ Each skill is a short routine Claude loads when a task calls for it. User-invoke
 
 - [**fmk**](skills/fmk/SKILL.md): Fuck-marry-kill. Finds the right answer to anything **by elimination**: each round shows 3–8 concrete options, you **kill** the worst, **marry** a base and **steal** one trait, narrowing until you'd put your name on it. User-invoked.
 - [**goal**](skills/goal/SKILL.md): Turns a **batch of prompts** or a stated outcome into a **checklist of goals** and works through them without stopping to check in, until **each one is verified**. User-invoked.
+- [**name-it**](skills/name-it/SKILL.md): Names **companies, products, machines, repos, domains and taglines**. Goes wide across many groups of ideas, cuts hard against fixed rules, narrows by **elimination rounds**, and can check which **domains are actually buyable**. Accounts and scripts get **plain, accurate** names; only products and machines get creative ones.
 - [**spec-audit-loop**](skills/spec-audit-loop/SKILL.md): Builds **numbered steps** from a source spec or proposal, then runs **strict audit-and-fix loops** until every item in the document is met.
 
 ### Skills for setting Claude up
