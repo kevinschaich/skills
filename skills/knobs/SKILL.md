@@ -1,6 +1,6 @@
 ---
 name: knobs
-description: "Live knobs, then lock it in: for a choice that is continuous or judged by eye (color, glow, bloom, opacity, gradients, spacing, easing, fonts, layouts, overlays, texture quality), build temporary dev-only controls in the real UI (sliders, tabs of very different variants, toggle buttons, an arrow-key picker), let the user judge by eye and paste the values back, hardcode them exactly, then delete every bit of scaffolding. Use for /knobs, /tune-then-lock, \"give me sliders for\", \"give me N options in tabs\", \"let me toggle between\", \"make a dev-only picker\", \"font chooser\", \"build a demo page with 5-10 versions\", \"I'll pick\", \"lock that in\", \"remove the dev tooling\", or when two rounds of \"slightly more orange\" text tweaks haven't converged."
+description: "Live knobs, then lock it in: for a choice that is continuous or judged by eye (color, glow, bloom, opacity, gradients, spacing, easing, fonts, layouts, overlays, texture quality), build temporary dev-only controls in the real UI, page, render or app, whatever the stack (sliders, tabs of very different variants, toggle buttons, an arrow-key picker), let the user judge by eye and paste the values back, hardcode them exactly, then delete every bit of scaffolding. Use for /knobs, /tune-then-lock, \"give me sliders for\", \"give me N options in tabs\", \"let me toggle between\", \"make a dev-only picker\", \"font chooser\", \"build a demo page with 5-10 versions\", \"I'll pick\", \"let me play with it\", \"let me tweak it myself\", \"lock that in\", \"remove the dev tooling\", or when two rounds of \"slightly more orange\" text tweaks haven't converged."
 ---
 
 # /knobs
@@ -11,9 +11,9 @@ Models have no eye and drift toward one safe value nudged a bit at a time. Put t
 
 - **Continuous** (a color, glow, opacity, radius, duration): one slider per parameter, with the current value shown next to it.
 - **A few discrete directions** (an overlay style, a layout): tabs or toggle buttons, default 5 very different variants.
-- **A catalog** (fonts, icons, assets): an arrow-key picker that cycles items, lets the user star favorites per category and cycle only the shortlist. Persist favorites and the current pick in localStorage so a refresh keeps them.
+- **A catalog** (fonts, icons, assets): an arrow-key picker that cycles items, lets the user star favorites per category and cycle only the shortlist. Persist favorites and the current pick (localStorage, a local file, the platform's preferences) so a reload keeps them.
 
-Ask nothing you can infer. Note any budget (e.g. total assets under 5 MB) and the shared input that should drive every variant (e.g. simulated voice amplitude, the same sample data).
+Ask nothing you can infer. Note any budget (e.g. an asset size or frame-time limit) and the shared input that should drive every variant (e.g. the same sample data, animation or simulated signal).
 
 ## 2. Build the controls in the real thing
 
@@ -28,7 +28,7 @@ Ask nothing you can infer. Note any budget (e.g. total assets under 5 MB) and th
    ```
 
    Use the stack's equivalent (`process.env.NODE_ENV !== "production"`, a debug build flag, `#if DEBUG`). Keep the panel in its own file so deleting it is one step, and confirm a production build doesn't include it.
-5. **Copy-values button.** The panel has one button that copies the current state as JSON, so the user pastes exact numbers instead of describing them:
+5. **Copy-values button.** The panel has one button that copies the current state as JSON, (or prints it to the console or log, if there is no clipboard), so the user pastes exact numbers instead of describing them:
 
    ```js
    copyBtn.onclick = () => navigator.clipboard.writeText(JSON.stringify(values, null, 2));
@@ -51,7 +51,7 @@ On "lock that in" (with or without pasted JSON):
 
 ## 5. Delete the scaffolding
 
-Remove the panel file, its import and guard, the losing variants, unused options, and any state or localStorage keys the controls added. If third-party code was vendored and tuned, strip its config surface down to what's used. Search for the variant names and panel identifiers to confirm nothing is left, run the build and checks, and add one README or code-comment line only if the chosen value isn't self-explanatory.
+Remove the panel file, its import and guard, the losing variants, unused options, and any state or stored keys the controls added. If third-party code was vendored and tuned, strip its config surface down to what's used. Search for the variant names and panel identifiers to confirm nothing is left, run the build and checks, and add one README or code-comment line only if the chosen value isn't self-explanatory.
 
 ## Done when
 

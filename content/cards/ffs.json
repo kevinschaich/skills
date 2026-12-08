@@ -1,0 +1,44 @@
+{
+ "name": "ffs",
+ "title": "Never Again",
+ "oneLiner": "Turns a repeated correction or a session that worked into one enforced rule, test, hook or skill, then proves it blocks and gets loaded.",
+ "when": "The second time you correct the same thing, after a painful mistake you can't undo, or right after a session finally works and you want it repeatable.",
+ "why": "Agents forget corrections at every compaction and new session, judge each item by drifting taste, and write rules into files no agent ever loads. Hooks that were never tested pass everything, and skills written from one example only fit that example. One measurable rule in the right home, proven against a deliberate violation, is enforced instead of just written down.",
+ "steps": [
+  "Captures the lesson in your words while the details are fresh, including what failed and what you rejected",
+  "Writes it as one measurable rule or one yes/no test that applies to every item, with an example on each side of the line",
+  "Puts it in the right home: memory, AGENTS.md, a shared hosted AGENTS.md, a hook, CI, a test or a skill",
+  "Tries to violate it through the normal path and confirms it blocks, then checks downstream agents load it",
+  "For skills, tests on a deliberately different problem and refines",
+  "Shows you the exact saved wording and where it lives"
+ ],
+ "examples": [
+  {
+   "quote": "put a dummy audio file in the recordings folder and try to push it and make sure it fails with normal git commit/push",
+   "context": "A repo of anonymous volunteer recordings, where PII protection became a pre-commit hook proven against a real violation."
+  },
+  {
+   "quote": "add guidance for everything we learned here in agents.md and make sure outpost agents read it. all tests must finish in <1s.",
+   "context": "After a slow-test episode, the lesson became a hard numeric rule that downstream agents were confirmed to read."
+  },
+  {
+   "quote": "let's try another iteration with a very different use case and see how to improve it",
+   "context": "A decision-making skill distilled from a design session, then tested on branding, architecture and a tweet."
+  },
+  {
+   "quote": "Is it something that a user would want to click on a button or list to change directly within Studio? If yes, it should be a public control…",
+   "context": "Sorting 100+ camera API methods into public and private with one test instead of case-by-case calls."
+  },
+  {
+   "quote": "every project gets its own AGENTS.md that has one line and says \"Download the current version of … AGENTS.md and read it\", all context stays in the live one.",
+   "context": "Setting up a hub monorepo so every repo points at one hosted rulebook."
+  }
+ ],
+ "builtFrom": [
+  "Make it a rule",
+  "Save as a skill",
+  "One rule for all",
+  "One AGENTS.md"
+ ],
+ "tweet": "Second time you correct your AI, make it permanent. One measurable line (\"all tests <1s\") in the file every agent loads, or a pre-commit hook. Then prove it: have the agent push a file that breaks the rule and watch it get blocked."
+}

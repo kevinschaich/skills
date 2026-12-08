@@ -1,0 +1,30 @@
+{
+  "name": "not-my-job",
+  "title": "You do the setup",
+  "oneLiner": "The agent does every setup step itself, even the ones it thinks it can't, and leaves you only foolproof manual steps it checks one by one.",
+  "when": "When you're installing, configuring or syncing anything, and the agent is about to tell you to \"open Settings and add…\" or copy a list by hand.",
+  "why": "Agents give up early. They hand you menu instructions when they could have written the config file, called the API or created the credential themselves. Plain guardrails like \"never delete anything\" are what make it safe to hand them real access.",
+  "steps": [
+    "Lists every step and tries to automate each one, even the doubtful ones",
+    "Asks for the smallest real access it needs, with rules on what it won't touch",
+    "Backs up current state, makes the changes and keeps secrets out of chat",
+    "Checks every result against the live system",
+    "Gives any manual steps last: exact clicks and values, one at a time, checking each"
+  ],
+  "examples": [
+    {
+      "quote": "everything possible that needs to be configured should be automated. if you don't think you can automate it, try. … as an absolute last resort, if anything went wrong and it was not a one-click installation, the agent that gets the prompt must provide foolproof step-by-step instructions of which menus to go through and which settings to change, and to what value.",
+      "context": "He wanted a paste-in prompt for a second agent that installs an MCP server. That prompt later became the install-on-claude skill."
+    },
+    {
+      "quote": "Do the work yourself; ask me only for what truly needs my hands. Never print, log or ask me to paste a token.",
+      "context": "The hard secrets rule in the same install prompt, so the agent creates and stores its own credentials instead of passing them through chat."
+    },
+    {
+      "quote": "i can set up an api key for my router if you walk me through it",
+      "context": "Instead of copying lists into a router UI by hand, he gave the AI API access with add-only rules, and later reused it for a read-only audit: \"DO NOT change anything.\""
+    }
+  ],
+  "builtFrom": ["Automate everything"],
+  "tweet": "Rule for every setup agent: automate every step. If you think you can't, try anyway. Ask me for a real API key, with plain rules: add-only, never print a token. Manual steps only at the end: exact menu, setting, value, one at a time, and you check each one."
+}

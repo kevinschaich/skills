@@ -1,0 +1,45 @@
+{
+  "name": "osha",
+  "title": "Safety inspection",
+  "oneLiner": "Priced stages approved before any edit, a line budget where over is a FAIL, a fresh auditor until every item is MET, then one PR per stage and your test.",
+  "when": "Before any big build, rewrite, migration or spec-driven change, or when a refactor meant to make things lean keeps getting bigger and the progress reports sound better than the code looks.",
+  "why": "Agents treat every message as an order to edit, write code that never runs, keep adding layers, and call work done at 70-80% by grading themselves against whatever they touched last. Given a number, they hit it by changing what gets counted. Fixed acceptance items, an honest no-exclusions ruler, a fresh read-only auditor and a human test gate leave no room to move the definition of done.",
+  "steps": [
+    "Plan with no edits: numbered end-to-end stages priced in lines, arch impact and payoff, with acceptance items and if-then branches (refactor mode starts with what each part should cost given the platform)",
+    "Set a line target per stage and a hard cap, measured by a no-exclusions counter checked against tokei; you approve in one reply",
+    "Build one stage that runs end to end on its own",
+    "A fresh read-only auditor grades every item MET / NOT MET with evidence, budget included; fix and re-audit everything until clean",
+    "Open one PR for the stage and stop for your test; \"Merge PR #N and start stage N+1\" continues"
+  ],
+  "examples": [
+    {
+      "quote": "product bugs - rank each of them, if they are isolated and <10 lines to fix and don't touch anything, let's do those now. the bigger ones, let's do a second more thorough round afterwards.",
+      "context": "Triaging a bug list after asking for lines and architecture severity per fix."
+    },
+    {
+      "quote": "will I be able to run each stage vertically? e.g. sign in after stage 1?",
+      "context": "Asked while planning a ten-stage repo rebuild, before any code was written."
+    },
+    {
+      "quote": "/anthropic-skills:spec-audit-loop steps 1-7 of harness-synthesis.md, on branch …/improved-harness",
+      "context": "Starting a harness rebuild from a numbered spec, audited round after round until each item was met."
+    },
+    {
+      "quote": "…you're telling me 12.6k and it's 91k. stop sugarcoating.",
+      "context": "Pasting his own tokei count against a rosy report; the AI's figure covered only eight modules."
+    },
+    {
+      "quote": "docker is its own container runtime, it handles everything for us and we're leveraging it. to do that for the purposes of outpost, we probably need 500-1000 lines of code, not 9000",
+      "context": "A size review of an agent platform that turned into a should-cost vs costs-now table per component."
+    }
+  ],
+  "builtFrom": [
+    "Propose first",
+    "Decision-tree brief",
+    "Ship in stages",
+    "Audit against the spec",
+    "Line budget",
+    "What should this cost?"
+  ],
+  "tweet": "My big-change loop: plan first, no edits. Numbered stages priced in lines, each with a budget where over is a FAIL, counted by a script checked against tokei. A fresh agent audits MET / NOT MET until clean. One PR per stage, then my test. Mine claimed 12.6k. tokei said 91k."
+}

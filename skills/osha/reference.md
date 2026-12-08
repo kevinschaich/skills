@@ -3,7 +3,7 @@
 ## Plan + budget (phases 1-2, one reply)
 ```
 Scope: <one line>   Mode: new build | refactor | doc <path> steps N-M   Fence: planning only, nothing edited
-Baseline: tokei <total> (core <n>, left alone <n>); loc.sh matches (+/-<n>: <reason>)
+Baseline: <independent tool, e.g. tokei> <total> (core <n>, left alone <n>); counter matches (+/-<n>: <reason>)
 
 | # | Stage (you can now...) | +/- lines | Files | Arch | Buys you | Quick/Big | Target | Rec |
 Overall target <n> | Hard cap <n> | Rule: a stage over its target is a failure.
@@ -46,7 +46,7 @@ Stage 3: FAIL   (target 2,000 | cap 14,200)
 | Measure              | Covers     | Old    | New    | Target | Result |
 | loc.sh core          | src/ (all) | 4,120  | 2,310  | 2,000  | FAIL +310 |
 | loc.sh total         | whole repo | 11,400 | 9,870  | 14,200 | under cap |
-| tokei                | whole repo | 11,431 | 9,902  |   -    | matches script (+32: <reason>) |
+| tokei (independent)  | whole repo | 11,431 | 9,902  |   -    | matches script (+32: <reason>) |
 | git diff --shortstat | this stage |   -    | +612 / -1,940 | net removal | PASS |
 Biggest offenders: <file  lines  bar>
 Next: <cuts to reach target, with estimated lines each>
@@ -59,6 +59,6 @@ New build: the Old column may be dropped. Results are PASS or FAIL only.
 Breaker fired: yes/no
 Blocked: <item> - <reason> - <what would unblock it>
 Original requests: <request> - done / partial / blocked / not started
-Stale downstream surfaces: docs, cards, project pages, repo descriptions
+Stale downstream surfaces: docs, READMEs, changelogs, project pages, repo descriptions
 Next unbuilt doc steps: ...   AUDIT.md: <path>
 ```

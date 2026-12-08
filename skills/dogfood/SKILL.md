@@ -1,6 +1,6 @@
 ---
 name: dogfood
-description: "Partway through work, reviews what the agent keeps doing by hand and which tools it wishes it had, builds those tools, and uses them to check the live thing itself instead of asking the user to look, capturing the exact moment something breaks. Optionally the user removes its direct access (shell or SSH on the target), so all work goes through the user's own product or tools and every workaround becomes a ticket. Ends with an honest review of the tools as a backlog. Use for /dogfood, /build-your-tools, \"what tools are you missing\", \"build the tools you need\", \"dogfood <product>\", \"you're not allowed to touch X directly\", \"why aren't you using the new tool\", \"you look at them\", \"there's a screenshot tool\", \"use mine\", \"screenshot it when…\", \"look again\", or before asking the user to check something."
+description: "Partway through work, reviews what the agent keeps doing by hand and which tools it wishes it had, builds those tools, and uses them to check the live thing itself instead of asking the user to look, capturing the exact moment something breaks. Optionally the user removes its direct access (shell or SSH on the target), so all work goes through the user's own product or tools and every workaround becomes a ticket. Ends with an honest review of the tools as a backlog. Use for /dogfood, /build-your-tools, \"what tools are you missing\", \"build the tools you need\", \"dogfood <product>\", \"eat your own dog food\", \"check it yourself\", \"you're not allowed to touch X directly\", \"why aren't you using the new tool\", \"you look at them\", \"there's a screenshot tool\", \"use mine\", \"screenshot it when…\", \"look again\", or before asking the user to check something."
 ---
 
 # dogfood
@@ -9,7 +9,7 @@ Purpose: turn the agent's own friction into tools, then make it look at the real
 
 ## Procedure
 
-1. **Audit the session.** List every action done 3 or more times by hand: raw shell, curl, ssh, browser capture, one-off scripts, copy-paste between tools. Give each a count.
+1. **Audit the session.** List every action done by hand repeatedly (default: 3 or more times): raw shell, curl, ssh, browser capture, one-off scripts, copy-paste between tools. Give each a count.
 2. **Name the missing tools.** Also ask: "what tool would have made the last hour easier?" For each, write a name (what it does, not where it lives), its arguments, what it returns and how it fails. Put it where it belongs: the product's MCP server or CLI, a dev-only API route, or a project script.
 3. **Build, reload, call each one once** with a real input and check its output. From here on the standing rule is: if a tool is missing, create it, reload, use it. Don't fall back to the raw shell.
 4. **Dogfood mode (when the user asks, or when direct access is removed).** Stop all direct access to the target (shell, SSH, direct DB, editing files on the host). Do everything through the user's product or tools. When you struggle, work too hard or lack a tool, that's a product gap: write it as a ticket (what you tried to do, what was missing, the workaround you'd have used), and fix it now if it blocks.

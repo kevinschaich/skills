@@ -1,6 +1,6 @@
 ---
 name: ffs
-description: "Make a lesson permanent so no future session repeats the mistake. The second time the user corrects something, or right after a session finally works, turn it into one measurable rule, one test that applies to every item, or a new or updated skill; put it in the right home (memory, project AGENTS.md or CLAUDE.md, a shared hosted AGENTS.md, a pre-commit hook, CI check or test, or a skill); then prove it bites with a deliberate violation and confirm downstream agents load it. Use for \"/ffs\", \"we talked about this\", \"never do that again\", \"from now on\", \"add to memory\", \"put this in AGENTS.md\", \"make this a rule everywhere\", \"make sure this can't happen again\", \"turn this into a skill\", \"detail your exact methodology\", \"this skill is too prescriptive\", \"be consistent\", \"make it all match\", \"record the exception\". Also: /never-again."
+description: "Make a lesson permanent so no future session repeats the mistake. The second time the user corrects something, or right after a session finally works, turn it into one measurable rule, one test that applies to every item, or a new or updated skill; put it in the right home (memory, project or shared AGENTS.md / CLAUDE.md, a hook, CI check or test, or a skill); then prove it bites with a deliberate violation and confirm downstream agents load it. Use for \"/ffs\", \"we talked about this\", \"never do that again\", \"from now on\", \"add to memory\", \"put this in AGENTS.md\", \"make this a rule everywhere\", \"make sure this can't happen again\", \"turn this into a skill\", \"this skill is too prescriptive\", \"be consistent\", \"record the exception\", \"remember this\", \"stop doing X\", \"how many times do I have to say\". Also: /never-again."
 ---
 
 # /ffs
@@ -9,14 +9,14 @@ Turn a correction or a working session into something durable that is enforced a
 
 ## Procedure
 1. **Capture it now, in the user's words.** Quote the correction or the lesson. For a session that worked, rebuild the real method while it is fresh: settings, files not to touch, checks run before "done", approaches that failed and why, and what the user rejected or praised. Don't edit the result that worked while you write it up.
-2. **Write one rule, not many calls.** One blunt line, no "prefer" or "try to", measurable where possible ("every test finishes in <1s", "no PII metadata in recordings/"). If it governs many similar items, phrase it as a yes/no test with the user's point of view ("would a user click this in the UI? yes: public; setup or mode-switching: private"). Add the "if no" side, the boundary (what stays allowed), and 1-2 named examples on each side of the line. For taste, add one hard limit (one typeface; B&W plus one accent) and a toggle if two directions compete.
+2. **Write one rule, not many calls.** One blunt line, no "prefer" or "try to", measurable where possible ("every test finishes in <1s", "no personal data in exported files", "every claim has a source link"). If it governs many similar items, phrase it as a yes/no test with the user's point of view (e.g. "would a user click this in the UI? yes: public; setup or mode-switching: private"). Add the "if no" side, the boundary (what stays allowed), and 1-2 named examples on each side of the line. For taste, add one hard limit (one typeface; B&W plus one accent) and a toggle if two directions compete.
 3. **Pick the strongest home that fits:**
 
    | Lesson | Home |
    |---|---|
    | Personal habit or preference | memory |
    | Invariant of this repo | root AGENTS.md (CLAUDE.md points to it) |
-   | Convention for every repo | the shared hosted AGENTS.md, not the repo |
+   | Convention for every repo | a shared, hosted AGENTS.md if one exists, not each repo |
    | Tool behavior | that tool's description |
    | Irreversible risk (PII, secrets, broken pushes) | pre-commit/pre-push hook or CI check |
    | Regression or silent failure | a test, or a per-link status check that fails loudly |

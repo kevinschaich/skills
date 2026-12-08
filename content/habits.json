@@ -1,0 +1,78 @@
+[
+ {
+  "title": "Say it in numbers",
+  "blurb": "Every note says how big a change you want and gives numbers: percentages, timecodes, exact old \u2192 new text. \"Darker\" means nothing.",
+  "from": [
+   "Precise feedback",
+   "How big a change"
+  ],
+  "quote": "i feel like the lighting exposure decreases are not really showing well. try something drastic like 50% lower than current"
+ },
+ {
+  "title": "Name the habit",
+  "blurb": "When it keeps making the same kind of mistake, name the pattern once (\"BOT\", \"you're being contrarian\") instead of fixing each case.",
+  "from": [
+   "Name the habit"
+  ],
+  "quote": "improve this, don't sound like a bot"
+ },
+ {
+  "title": "Teach it the domain",
+  "blurb": "When answers look right on paper but can't exist, stop asking for fixes and explain the real limits and mechanism.",
+  "from": [
+   "Here's how it really works"
+  ],
+  "quote": "i don't have control in the game to say \"exactly 127 iron ore/min go down this belt, the rest go down this belt\". it's splitters and mergers"
+ },
+ {
+  "title": "Paste the evidence",
+  "blurb": "Don't describe the bug. Paste the raw logs, CI output, transcripts and recordings, plus one line on what worked and what didn't.",
+  "from": [
+   "Here are the logs"
+  ],
+  "quote": "This chat was actually fantastic and blew my mind. But it still didn't create any TODOs."
+ },
+ {
+  "title": "Make each test count",
+  "blurb": "Before you test by hand, ask whether it has every log it needs to diagnose a failure. Record test input once so it can rerun without you.",
+  "from": [
+   "Before I test"
+  ],
+  "quote": "do you have everything you need to debug it if it's still happening before i try"
+ },
+ {
+  "title": "Run a fleet",
+  "blurb": "One session builds while another drafts the next prompt. Side sessions get scoped briefs and a shared notes folder.",
+  "from": [
+   "Session fleet"
+  ],
+  "quote": "In another chat we're working on updating Outpost to follow this. Help me refine this prompt for when it finishes, cleaning it up and updating any verbiage to match the proposal and removing any old stuff"
+ },
+ {
+  "title": "Be its hands",
+  "blurb": "For hardware, sudo or GUI steps, let it be the operator: it gives one step, you do it and paste the result.",
+  "from": [
+   "You drive, I'm the hands"
+  ],
+  "quote": "instead of asking me is part A/part 1 done i would like you to walk me through things step by step / interactive... tell me what to do with Everest and I'll do it."
+ },
+ {
+  "title": "Code first, AI for the rest",
+  "blurb": "Deterministic code handles the bulk. An agent clears the last hundred cases once, and saves the result as data.",
+  "from": [
+   "Code first, AI for the rest"
+  ],
+  "quote": "after this matching round, how about instead of code for the remaining matcher if theres legitimately less than 100 left to go we use the matches we alrady have you launch an agent to do queries and fuzzy match things"
+ },
+ {
+  "title": "Keep your own voice",
+  "blurb": "Write the draft yourself with <angle-bracket notes>, ask for alternatives per line, then switch it to critique-only once the flow works.",
+  "from": [
+   "Fill in my draft",
+   "Critique, don't rewrite",
+   "Write like me",
+   "Copy pass"
+  ],
+  "quote": "It is a craft for the restless, the impatient, the wanderers who collect moments <metaphor needed here>"
+ }
+]

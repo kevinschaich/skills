@@ -1,0 +1,34 @@
+{
+  "name": "bs",
+  "title": "Call BS",
+  "oneLiner": "One word tells Claude you know its claim is wrong. It drops the claim, says what it really knew versus guessed, and gives the real answer or \"I don't know\".",
+  "when": "The moment a diagnosis, an \"impossible\" limit or a number sounds plausible but you know it can't be true.",
+  "why": "Models state guesses in the same confident voice as facts, then defend them when challenged: they repeat the error message, cite half-remembered docs and blame the platform. /bs skips the argument. Your confidence counts, the claim goes, and the reply has to separate what was verified from what was made up.",
+  "steps": [
+    "Names the claim you're calling out",
+    "Drops it with no defending and no request for proof",
+    "Splits what it actually verified from what it guessed",
+    "Gives the corrected answer, or \"I don't know\" plus the likely real causes",
+    "Rolls back anything built on the bad claim (a quick check only if it takes seconds)"
+  ],
+  "examples": [
+    {
+      "quote": "i think it's impossible we're actually hitting a rate limit barely anyone is using this",
+      "context": "The AI blamed a 1Password rate limit because the error message said so. The real bug was a web server library overriding Node's Response."
+    },
+    {
+      "quote": "this literally works fine in vanilla claude tag without a custom self hosted env",
+      "context": "Claude blamed the platform's design for slow responses. It admitted the assumption came from one misread sentence."
+    },
+    {
+      "quote": "I don't believe any of that.\n\narc can show a 4k 60p youtube video and use 0.5% cpu",
+      "context": "The agent said a video viewer's CPU use was near the floor. It went from about 44% to about 3% of a core."
+    },
+    {
+      "quote": "I'm not sure that's right. I just walked past around minute 28 and they still went off.",
+      "context": "A motion-sensor timeline the user had seen in person sent Claude back into the automation code, where it found two real bugs."
+    }
+  ],
+  "builtFrom": ["Call BS", "Known-answer check", "Benchmark it fairly"],
+  "tweet": "My most-used command is /bs. It means \"I know that's wrong.\" No debate, no \"can you show me evidence\". The AI drops the claim, says what it actually knew versus guessed, and gives the real answer or \"I don't know\". Most of the time, the \"rate limit\" was a guess."
+}

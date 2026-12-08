@@ -1,0 +1,30 @@
+{
+  "name": "dogfood",
+  "title": "Build your own tools",
+  "oneLiner": "The agent builds the tools it keeps wishing it had, uses them to check the live thing itself, and can route all its work through your product.",
+  "when": "Midway through a long build or debugging session, when the agent keeps reaching for curl and ssh, or asks you to go look at something it could check itself.",
+  "why": "Agents stick to habits and hand checks back to you. With a shell they quietly work around the gaps in your product, so you never see them, and they test a stand-in or an idle frame where nothing looks wrong. Asking what's missing turns their friction into a spec, and taking away the escape hatch exposes the gaps.",
+  "steps": [
+    "Lists the actions it has repeated by hand and the tools it wishes it had",
+    "Builds those tools, reloads and tests each with a real call",
+    "Checks the live thing itself, capturing the exact moment it breaks",
+    "Optionally works only through your product, filing every workaround as a ticket",
+    "Ends with an honest review of the tools as a backlog"
+  ],
+  "examples": [
+    {
+      "quote": "what mcp tools are you missing that would have been helpful for routine actions you've called a bunch of times already to debug?",
+      "context": "Asked midway through a long app build. The agent then built tools like run_model_calls and outpost_screenshot, under the standing rule \"if you need a tool that doesn't exist, create it, reload, then use the tool.\""
+    },
+    {
+      "quote": "If you are finding yourself struggling, working too hard, or lacking the tools necessary to do something on [the machine], that probably means we need a new tool or to improve the existing ones.",
+      "context": "A ban on direct machine access for the rest of the chat. The product picked up several new tools."
+    },
+    {
+      "quote": "screenshot it right as it goes around a corner. it doesn't follow the tube.",
+      "context": "An animated recording light. A generic screenshot looked fine. The frame at the corner showed the bug, and the fix was to draw the tail along the path itself."
+    }
+  ],
+  "builtFrom": ["Build your own tools"],
+  "tweet": "Midway through a long agent session, ask \"what tools are you missing for stuff you've done by hand 10x?\" Have it build them and check the live thing itself. Then ban ssh on the target so everything goes through your product. Every workaround becomes a ticket."
+}

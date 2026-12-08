@@ -1,0 +1,33 @@
+{
+ "name": "tldr",
+ "title": "Just the status",
+ "oneLiner": "Turns a wall of text into a checklist of everything you asked for, each marked done or not, plus only the decisions it needs from you.",
+ "when": "When the reply is six paragraphs and you only want to know whether your five asks are done. Or before a long session's work starts, to check nothing you asked for got lost.",
+ "why": "Agents bury the answer to \"is it done?\" under preamble, process recaps and next-step suggestions, and they report things as done that were never checked. In long sessions, early asks also get compacted away or were only implied, so the agent works confidently from a partial list.",
+ "steps": [
+  "Reads every user message since the last /tldr, including turns before compaction",
+  "Lists each ask, from your messages only, with inferred ones marked",
+  "Marks each done, in progress, not done or blocked, with one line of evidence",
+  "Counts something as done only if it was verified, not just claimed",
+  "Ends with \"Needs you\": only the questions blocking progress, each with options",
+  "Optional standing rule for CLAUDE.md makes every reply take this shape"
+ ],
+ "examples": [
+  {
+   "quote": "what else did i ask you for, before you begin? … I don't want to ask again for everything i already asked for",
+   "context": "Late in a long multi-repo session full of stacked requests, he made the agent list the backlog, added what was missing, then asked \"Got everything you need now?\""
+  },
+  {
+   "quote": "give me a full list of the features i'm requesting from a piece of software here",
+   "context": "After a wandering chat about Notion alternatives, the agent pulled his scattered requirements into one list with inferred items marked as implied."
+  },
+  {
+   "quote": "too much detail, and no bullets, maybe 2 sentences",
+   "context": "He cut the requirements list down in steps to a generic two-sentence question, and kept checking it still said what he meant."
+  }
+ ],
+ "builtFrom": [
+  "Recap my asks"
+ ],
+ "tweet": "Agents answer \"did you do the 5 things?\" with 6 paragraphs. /tldr: one line per ask, marked done / in progress / not done / blocked with evidence, done only if verified. Then just the questions it needs answered, with options. Nothing else."
+}

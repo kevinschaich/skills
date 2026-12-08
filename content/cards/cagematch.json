@@ -1,0 +1,42 @@
+{
+ "name": "cagematch",
+ "title": "Cage Match",
+ "oneLiner": "Sends one problem to several independent agents or models, disqualifies the ones with real bugs, merges the best parts, and says who caught what.",
+ "when": "When you have competing fixes from different models, want a second model to sign off on a plan, or one agent keeps landing on the obvious answer to an open question.",
+ "why": "A single model approves its own plan, can't see its blind spots, and anchors on its earlier suggestions. Side-by-side candidates with neutral briefs expose bugs a lone answer hides, and fixed criteria plus a stop rule keep the judging on the merits and the cost bounded.",
+ "steps": [
+  "Write one neutral brief, the filters, a kill list and the judging criteria",
+  "Set N agents and a stop rule",
+  "Give each agent or model a distinct angle and run them in parallel",
+  "Disqualify candidates only for named flaws",
+  "Merge the strongest pieces into a new version and pick objectively",
+  "Report what each agent contributed and what is still open"
+ ],
+ "examples": [
+  {
+   "quote": "Great. We have 3 potential fixes. Select the most robust one.",
+   "context": "Fixes from Claude, ChatGPT and Gemini pasted into one chat; the comparison exposed a fallback returning false and a deprecated key."
+  },
+  {
+   "quote": "I asked Codex and Cursor to do the same thing, their outputs are in `…/Codex` and `…/Cursor`. Review their outputs fully, and incorporate anything we missed into our output.",
+   "context": "A three-way bake-off on a large brief; the merge went into a new v2 folder and the originals were left untouched."
+  },
+  {
+   "quote": "double check this with fable 5.2 on high effort, then, once you both agree, give me a nice easy to read html doc of the plan",
+   "context": "Consensus review of a refactor plan, with a late hard requirement added for the reviewer to check against."
+  },
+  {
+   "quote": "give me 20 possible architectures here, 1 per agent in a workflow, then you pick the 3 best and explain them to me clearly",
+   "context": "Stuck on a tangled repo-split decision after a long, frustrated chat; agents were told not to be swayed by past context."
+  },
+  {
+   "quote": "kill argo/flyte, airflow/prefect, langgraph, tried them all they suck.",
+   "context": "Choosing a workflow engine. Hard filters up front plus one-line rejections cut the shortlist down to two."
+  }
+ ],
+ "builtFrom": [
+  "Second opinion",
+  "Fan out agents"
+ ],
+ "tweet": "Don't ask one model. Send the same neutral brief to 3-5 agents, Claude, Codex, Gemini, one angle each. Kill any answer with a named bug, merge the best parts, say who caught what. Mine caught a fallback that silently returned false and a deprecated key. Stop after 2 rounds."
+}

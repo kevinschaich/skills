@@ -2,13 +2,13 @@
 
 # Skills
 
-Proven routines for Claude to decide, finish and polish
+What 3 years and thousands of chats taught me about working with Claude
 
 **[Try it →](https://kevinschaich.com/project/skills/)**
 
 ## How it works
 
-Each skill is a short routine Claude loads when a task calls for it. Type its name to run it (`/tldr`, `/bs`, `/osha`). The first set comes from [Field Notes](https://kevinschaich.com/project/field-notes/), where the habits were mined from my own chats with Claude.
+Each skill is a short routine Claude loads when a task calls for it. Type its name to run it (`/tldr`, `/bs`, `/osha`). The first sets were distilled from my 245 most recent chats with Claude; [the site](https://kevinschaich.com/project/skills/) shows each one with the real prompts behind it, plus a block of rules to paste into CLAUDE.md.
 
 ### Skills for getting a straight answer
 
@@ -58,6 +58,12 @@ Each skill is a short routine Claude loads when a task calls for it. Type its na
 - [**google-images**](skills/google-images/SKILL.md): Finds and downloads 5–10 original **4K+ images** (long edge ≥3840px) from a Google Images search.
 
 ## Run locally
+
+```bash
+bun install && bun dev
+```
+
+## Install
 
 Install with the skills CLI:
 

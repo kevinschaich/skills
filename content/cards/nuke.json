@@ -1,0 +1,30 @@
+{
+  "name": "nuke",
+  "title": "Start From Scratch",
+  "oneLiner": "Stops the patching, writes a one-line post-mortem, a keep-list and a may-break list, then rewrites clean on a fresh branch.",
+  "when": "When a refactor is growing instead of shrinking, the same fix keeps failing, or you're making centimeters of progress instead of miles.",
+  "why": "AI refactors stay anchored to the code that exists. They protect every old assumption and add shims instead of redesigning, or overshoot and quietly drop features. A post-mortem of both failure modes, a keep-list and explicit permission to break compatibility turn the shuffle into a real redesign.",
+  "steps": [
+    "Calls the stall and restates the goal with a number",
+    "Writes one line per failed attempt and turns each into a rule",
+    "Lists what must survive and what may break, with the intent behind each rule",
+    "Resets to a known-good baseline and opens a fresh branch",
+    "Designs a minimal core from the goal, then rebuilds keep-list features on top in stages that each run end to end"
+  ],
+  "examples": [
+    {
+      "quote": "what if I let you break stuff without backwards compatibility? if you could tear out all the assumptions we made 3 weeks ago and start fresh, and actually make things lean?",
+      "context": "After ten incremental stages of the Outpost rebuild left the core three times the size of the features."
+    },
+    {
+      "quote": "refactor A - cut a bunch of features from Outpost without permission, then tried to add them back and broke everything (abandoned, re-check out `main` and try again)\nrefactor B - was so afraid of cutting features that it only cut 4% of the total codebase",
+      "context": "The opening of a third refactor attempt, a post-mortem of both earlier failures written before any new rules."
+    },
+    {
+      "quote": "instead, I am going to say the core features we want to keep … everything else needs a sanity check, a complete gutting and a rebuild. i have said what we care about and you have full autonomy.",
+      "context": "The same brief replaces a cut-list with a keep-list and later adds the intent behind each rule."
+    }
+  ],
+  "builtFrom": ["Start over"],
+  "tweet": "When an AI refactor stalls, /nuke it. Reset to main. One line per failed attempt (one cut features, one only cut 4%), a keep-list, \"no backwards compat, full autonomy on everything else.\" New branch, lean core first, features rebuilt on top. You get a redesign, not shuffled code."
+}

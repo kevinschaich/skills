@@ -1,6 +1,6 @@
 ---
 name: fmk
-description: "Fuck-marry-kill: find the right answer to anything taste-driven by elimination. Show 3-8 concrete, very different options per round; the user kills (one word why), marries a base, steals a trait and freezes each dimension, broad to fine, until they'd put their name on it. For names, starts from a taste brief of liked and hated references and the real rules. Hands continuous, judged-by-eye choices (exact color, glow, spacing) to /knobs. Use for /fmk, \"fuck marry kill\", \"give me options and I'll kill them\", \"I'll know it when I see it\", K:/M:/F:/freeze replies, \"name ideas for\", \"10 more\", \"more versions of 4\", or any design, copy, name, architecture or plan decided by gut reaction instead of a spec."
+description: "Fuck-marry-kill: find the right answer to anything taste-driven by elimination. Show 3-8 concrete, very different options per round; the user kills (one word why), marries a base, steals a trait and freezes each dimension, broad to fine, until they'd put their name on it. For names and short copy, starts from a taste brief of liked and hated references and the real rules. Hands continuous, judged-by-eye choices (exact color, glow, spacing) to /knobs. Use for /fmk, \"fuck marry kill\", \"give me options and I'll kill them\", \"I'll know it when I see it\", \"show me some options\", \"help me choose\", \"I can't decide\", K:/M:/F:/freeze replies, \"name ideas for\", \"10 more\", \"more versions of 4\", or any design, copy, name, architecture, strategy or plan decided by gut reaction instead of a spec."
 ---
 
 # /fmk
@@ -17,20 +17,20 @@ Freeze a dimension when the options stop changing much (usually 3-5 rounds), the
 
 ## Round 0: dimensions and taste brief
 
-- Read `~/.claude/taste.md` (or the host's memory) and any `fmk-log.md` next to the work. Never offer anything a logged kill reason already rules out.
+- Read any saved taste notes (e.g. `~/.claude/taste.md`, or the host's memory) and any `fmk-log.md` next to the work. Never offer anything a logged kill reason already rules out.
 - List the ~5 dimensions that matter, biggest to finest, as one quick widget; the user picks and kills, you order so what constrains comes first. Ladders: **design** concept → layout → color and type → spacing → details; **writing** angle → structure → voice → lines → words; **naming** territory → name → how it's written; **systems** shape → where state lives → key flows → interfaces; **plans** bet → sequence → scope cuts → first step.
-- **Taste brief, when references carry the taste** (always for names, titles, taglines, handles, domains, plates). If the user hasn't given one, ask in one message: 2-3 things they like and *why* ("made up but ubiquitous", "says what it does"), patterns they hate ("no -ify / -ly"), competitors, hard rules, budget (e.g. domain price). Read the project's AGENTS.md naming rules first. If they paste an official rulebook, quote it back as a checklist and check their own ideas against it (pass/fail and why) before generating. Never invent rules the real rulebook doesn't have.
+- **Taste brief, when references carry the taste** (always for names, titles, taglines, handles, domains). If the user hasn't given one, ask in one message: 2-3 things they like and *why* ("made up but ubiquitous", "says what it does"), patterns they hate ("no -ify / -ly"), competitors, hard rules, budget (e.g. domain price). Read the project's own naming or style rules first (AGENTS.md, a style guide, brand docs). If they paste an official rulebook, quote it back as a checklist and check their own ideas against it (pass/fail and why) before generating. Never invent rules the real rulebook doesn't have.
 - Skip anything already decided. Skip round 0 for small things (a tweet, one screen): sprawl the whole thing and let narrowing find the dimensions. A name still needs the brief.
 
 ## A round
 
 1. **Show, never describe.** Each option is the thing itself: a rendered mockup, the actual paragraph, the name in context, the command and its output. For abstract things, one picture and one plain sentence: an everyday metaphor and what the user would *notice* living with it. Mechanism goes in the log after the freeze.
 2. **Options differ on something the user cares about.** Never build a round out of a parameter (a threshold, a count): pick a sensible value, say it in one line. If the dimension *is* continuous, or two rounds of "slightly more X" haven't converged, switch to /knobs.
-3. **One card per option, judged and voted in the same place.** Build from `widget-template.html` in this skill's folder: full option at a judgeable size, F/M/K right under it. Static markup, one delegated listener; never rebuild controls with innerHTML after load.
+3. **One card per option, judged and voted in the same place.** Build from `widget-template.html` in this skill's folder: full option at a judgeable size, F/M/K right under it. Static markup, one delegated listener; never rebuild controls with innerHTML after load. If the host can't render HTML, use lettered blocks in chat with the same F/M/K shorthand.
 4. **Show only what's being judged.** Extras get a visible label or stay out. Never quietly alter an option inside its card.
 5. Per option, guess 2-4 likely kill reasons and 1-3 stealable traits as chips, so most answers are taps.
 6. One header line: what died last round (in their words) and what this round changes. Label invented content as placeholder.
-7. **Names and short copy:** default 10 (or the N asked for, even 100) spread across clearly different angles (invented words, descriptive, metaphors, compounds). Every option passes every rule and ban. Keep a visible running list of favorites and bans. Domain matters: check availability for the shortlist and flag anything over budget.
+7. **Names and short copy:** default 10 (or the N asked for, even 100) spread across clearly different angles (invented words, descriptive, metaphors, compounds). Every option passes every rule and ban. Keep a visible running list of favorites and bans. If a domain or handle matters, check availability for the shortlist and flag anything over budget.
 
 ### Reading the answer
 
@@ -44,11 +44,11 @@ Format: `K:B cluttered, C boring · M:A · F:D red band`. Also accept loose shor
 
 ## Freezing and taste
 
-On each freeze, append to `fmk-log.md` next to the work: dimension, what won with its concrete specifics (exact values, the exact string), and **why it won, derived from the kill reasons**. Record durable preferences, not project choices, in `~/.claude/taste.md` or the host's memory; if there is none, say so and put the lines in the Wrapped card. Never claim a save that didn't happen. A taste line no kill has confirmed in ~5 runs is marked `(fading)`, then dropped. Reopen a frozen dimension only if a later one keeps fighting it: say so, run one round on just it, refreeze. Frozen dimensions never drift while you work on later ones.
+On each freeze, append to `fmk-log.md` next to the work: dimension, what won with its concrete specifics (exact values, the exact string), and **why it won, derived from the kill reasons**. Record durable preferences, not project choices, in the taste notes or the host's memory; if there is none, say so and put the lines in the Wrapped card. Never claim a save that didn't happen. A taste line no kill has confirmed in ~5 runs is marked `(fading)`, then dropped. Reopen a frozen dimension only if a later one keeps fighting it: say so, run one round on just it, refreeze. Frozen dimensions never drift while you work on later ones.
 
 ## Finish
 
-After the last freeze, make the real thing (the page, the doc, the file, the plan); for a name, apply the exact final string everywhere it appears and offer to save the brief and bans to AGENTS.md. Check it yourself before showing it. End with a **Taste Wrapped** card in the work's own look: rounds, freezes, top kill words with counts, what always survived, fastest freeze. Real counts only.
+After the last freeze, make the real thing (the page, the doc, the file, the plan); for a name, apply the exact final string everywhere it appears and offer to save the brief and bans to the project's guidance file (e.g. AGENTS.md). Check it yourself before showing it. End with a **Taste Wrapped** card in the work's own look: rounds, freezes, top kill words with counts, what always survived, fastest freeze. Real counts only.
 
 **Done when** the user says they'd put their name on it or every dimension is frozen, and the real artifact exists.
 

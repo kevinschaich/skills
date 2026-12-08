@@ -1,0 +1,33 @@
+{
+  "name": "knobs",
+  "title": "Live knobs",
+  "oneLiner": "Get temporary sliders, tabs or a picker in your real UI, tune by eye, paste the values back, and the AI locks them in and deletes the controls.",
+  "when": "A color, glow, gradient, font or spacing keeps coming out almost right, and another round of \"slightly more orange\" in chat won't land it.",
+  "why": "Models have no eye. They settle on one safe value and nudge it a bit at a time, and describing a visual target in words loses the detail. Live controls hand the continuous choice to you, the copy button gives the AI exact numbers, and the lock-in step keeps dev panels and dead variants out of the codebase.",
+  "steps": [
+    "Picks the control: sliders for continuous values, tabs of very different variants, or an arrow-key picker with a saved shortlist",
+    "Builds it in the real page, gated to the dev server so it can never ship",
+    "Adds a copy-values button that puts the current settings on your clipboard as JSON",
+    "You judge by eye and paste the values back with \"lock that in\"",
+    "Hardcodes the values exactly, then deletes the panel, the losing variants and any leftover state"
+  ],
+  "examples": [
+    {
+      "quote": "ok give me sliders for orangeness, bloom, glow i can't take this anymore",
+      "context": "After several rounds of text-only color and glow tweaks; the slider values were then pasted back with \"lock both of those in.\""
+    },
+    {
+      "quote": "Make a font chooser (only when dev server is running on localhost) that lets me pick between local fonts on my computer… cycle with the arrow keys, and for each category mark a subset of favorites that i can then cycle between as a shortlist. This list should persist between refreshes. When we're done, I want to lock these in",
+      "context": "Picking site typography in the real page instead of from a list of names."
+    },
+    {
+      "quote": "I like gradient left to right the best. Lock that in. Increase the opacity at the start to 50%... Everything else stays the same. Remove the gradient dev model.",
+      "context": "After 3 toggle buttons between dim-layer overlay variants: lock the winner, one last tweak, delete the scaffolding."
+    }
+  ],
+  "builtFrom": [
+    "Sliders, then lock it in",
+    "Fuck-marry-kill (Tune mode)"
+  ],
+  "tweet": "Stop arguing with your AI about taste in prose. Ask for live sliders for color and glow, or 5 very different versions in tabs, dev-only on localhost. Tweak by eye, paste the JSON back, \"lock it in, delete the dev UI.\" Ten rounds of \"slightly more orange\" become one."
+}

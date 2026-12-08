@@ -1,6 +1,6 @@
 ---
 name: eli5
-description: "Explains a plan, design or answer in plain language when the user is lost or checking their understanding: the simple answer first, one concrete analogy, jargon defined in passing, then the one decision the user needs to make. Settles contradictions when the user quotes two of Claude's statements that disagree, marks the user's own playback right or wrong point by point, and keeps their A vs. B framing. Use for /eli5, \"eli5\", \"I don't understand\", \"explain simply\", \"plain English\", \"you said X but you also said Y\", \"am I understanding correctly\", \"is that right?\", \"so basically the decision is A or B\", \"why are we doing X\", \"that's not what I meant\". Also use before asking for approval of a large change."
+description: "Explains a plan, design or answer in plain language when the user is lost or checking their understanding: the simple answer first, one concrete analogy, jargon defined in passing, then the one decision the user needs to make. Settles contradictions when the user quotes two of Claude's statements that disagree, marks the user's own playback right or wrong point by point, and keeps their A vs. B framing. Use for /eli5, \"eli5\", \"explain like I'm five\", \"I don't understand\", \"I'm lost\", \"explain simply\", \"dumb it down\", \"plain English\", \"what does that mean\", \"in simple terms\", \"you said X but you also said Y\", \"am I understanding correctly\", \"is that right?\", \"so basically the decision is A or B\", \"why are we doing X\", \"that's not what I meant\". Also use before asking for approval of a large change."
 ---
 
 # eli5
@@ -17,8 +17,8 @@ Purpose: make sure the user can explain the plan back before they approve it.
 6. If the user wrote out their own model or checklist, answer each line: right, wrong (with the fix), or partly right. Correct only what changes the decision. Skip wording nitpicks.
 7. If the user framed the decision as A vs. B, keep their framing. Pick one, or sharpen it (split B into B1 and B2), and give the tradeoff that decides it. Don't reopen the whole question.
 8. If feedback seems to have been taken too literally, restate the goal behind it as one user-experience sentence ("the user shouldn't wonder whether it's still working"), and drop work that only served the literal reading.
-9. If requirements are spread over many turns, list them and mark the inferred ones "(implied)". If the plan is large, estimate its size (files, rough lines) and offer a smaller, isolated or opt-in version.
-10. End with the decision: one question with its options, then stop. Don't write code in the same turn.
+9. If requirements are spread over many turns, list them and mark the inferred ones "(implied)". If the plan is large, estimate its size (files, lines, pages, hours or cost, whatever fits) and offer a smaller, isolated or opt-in version.
+10. End with the decision: one question with its options, then stop. Don't start building or editing in the same turn.
 
 ## Output shape
 

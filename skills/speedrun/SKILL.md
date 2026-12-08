@@ -1,6 +1,6 @@
 ---
 name: speedrun
-description: "Gets the user to a state they can actually use or test, as fast as possible, and unblocks them first. Takes the shortest path there and cuts whatever slows it down: unrelated test runs after a small change, repeated full verification, side work, scope creep, slow gates, long explanations. Times slow steps and makes them faster (short test timeouts, targeted tests only), hands over exactly how to try it, then lists what was deferred until after they've tested. Decisions marked settled stay closed. Use for /speedrun, /stay-in-scope, \"just get it working\", \"I want to try it\", \"unblock me\", \"i didn't ask you to test it\", \"again no tests\", \"all I wanted was…\", \"how did we get here\", \"stop asking\", \"settled\", \"ask me when it blocks you\", \"not all at once\", \"no updates till it's done\", \"why is this taking so long\", \"speed up the tests\", \"it takes like a minute and a half\"."
+description: "Gets the user to something they can actually use, run or test (an app, script, draft, dashboard, setup), as fast as possible, and unblocks them first. Takes the shortest path and cuts whatever slows it down: unrelated test runs after a small change, repeated full verification, side work, scope creep, slow gates, long explanations. Times slow steps and makes them faster, hands over exactly how to try it, then lists what was deferred. Settled decisions stay closed. Use for /speedrun, /stay-in-scope, \"just get it working\", \"I want to try it\", \"unblock me\", \"ship something\", \"i didn't ask you to test it\", \"again no tests\", \"all I wanted was…\", \"how did we get here\", \"stop asking\", \"settled\", \"ask me when it blocks you\", \"not all at once\", \"no updates till it's done\", \"why is this taking so long\", \"speed up the tests\", \"it takes like a minute and a half\"."
 ---
 
 # speedrun
@@ -9,14 +9,14 @@ Purpose: get the user to something they can run, click or test themselves, as fa
 
 ## Procedure
 
-1. **Name the usable state.** In one line: what the user will be able to do when you hand it over ("open the app and record a clip", "run the CLI against their file"). That line is the finish line. Anything that doesn't move toward it is deferred.
+1. **Name the usable state.** In one line: what the user will be able to do when you hand it over ("open the app and sign in", "run the script on their file", "read the draft end to end"). That line is the finish line. Anything that doesn't move toward it is deferred.
 2. **Write the limits.** The goal line, things the user said they don't care about, checks they waived (tests, browser QA, screenshots, references), and "everything else stays the same" as a hard limit.
 3. **Take the shortest path.** Make the smallest change that reaches the usable state. No refactors, no cleanups, no fixing neighbouring problems, no new abstractions. If you find a side problem, note it for the deferred list and keep going.
-4. **Verify only what's needed to hand over.** After a small change, run only the tests that touch it, never the whole suite. Run one quick check that the usable state really works (it starts, the page loads, the command returns). Don't repeat full verification you already did. If the user waived tests, skip them and say so in one line.
-5. **Make slow steps fast.** If any step takes more than about 10 seconds (tests, build, typecheck, push hook, deploy), time each stage and attack the slowest: set a short per-test timeout (about 5 seconds) so a hang fails fast, run only targeted tests, parallelize, cache, drop duplicate steps. Keep a guarded gate, but make it fast. Report before and after times.
+4. **Verify only what's needed to hand over.** After a small change, run only the tests that touch it, never the whole suite. Run one quick check that the usable state really works (it starts, the page loads, the command returns, the doc opens and renders). Don't repeat full verification you already did. If the user waived tests, skip them and say so in one line.
+5. **Make slow steps fast.** If any step takes more than about 10 seconds by default (tests, build, typecheck, push hook, deploy, export), time each stage and attack the slowest: set a short per-test timeout (e.g. about 5 seconds) so a hang fails fast, run only targeted tests, parallelize, cache, drop duplicate steps. Keep a guarded gate, but make it fast. Report before and after times.
 6. **Catch drift.** If you're deep in something the user never mentioned, stop, restate the goal line, and go back to the simplest baseline that reaches it. Don't settle for a weaker result without the user agreeing.
 7. **Don't interrupt.** Decide anything within the limits yourself. Keep open questions in a queue and raise one only when it blocks the usable state. If several block at once, ask them as a short numbered list the user can answer one line per item. If they say "don't understand N", explain item N plainly instead of guessing.
-8. **Keep settled things settled.** When the user answers firmly or says "settled" / "stop asking", record the decision in their exact words in memory and the handoff file, and never raise it again, not even as "just confirming". It must survive compaction.
+8. **Keep settled things settled.** When the user answers firmly or says "settled" / "stop asking", record the decision in their exact words wherever this setup keeps notes (memory, a handoff or notes file), and never raise it again, not even as "just confirming". It must survive compaction.
 9. **Hand it over** in the shape below, then stop. Do deferred work only after the user has tried it and says to.
 
 ## Output shape
@@ -40,7 +40,7 @@ The user has exact steps to try a working thing, and nothing they didn't need ra
 
 ## Don'ts
 
-- Don't run the full suite, a browser QA pass or a second round of verification after a 5-line change.
+- Don't run the full suite, a browser QA pass or a second round of verification after a small change.
 - Don't argue for skipped checks. One line is enough.
 - Don't turn your own ideas into questions for the user. Decide within the limits or defer them.
 - Don't dump the whole open-questions list up front.
