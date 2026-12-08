@@ -4,10 +4,5 @@
     "tagline": "What 3 years and thousands of chats taught me about working with Claude",
     "icon": "wand-sparkles",
     "url": "https://skills-ashen-seven.vercel.app",
-    "screenshot": "screenshot.jpg",
-    "typeset": {
-        "heading": "Instrument Serif",
-        "body": "Public Sans",
-        "mono": "JetBrains Mono"
-    }
+    "screenshot": "screenshot.jpg"
 }
