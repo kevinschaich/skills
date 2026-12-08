@@ -1,12 +1,15 @@
 {
   "name": "kevinschaich-skills",
-  "owner": { "name": "Kevin Schaich", "url": "https://github.com/kevinschaich" },
+  "owner": {
+    "name": "Kevin Schaich",
+    "url": "https://github.com/kevinschaich"
+  },
   "plugins": [
     {
       "name": "kevinschaich-skills",
       "source": "./",
-      "description": "Skills for deciding by elimination, finishing work against a goal or spec, game rendering, and image-driven visual fixes.",
-      "version": "1.4.0"
+      "description": "Kevin Schaich's Claude skills: straight answers (tldr, bs, eli5), building (osha, speedrun), getting unstuck (handoff, cold-read, nuke, cagematch, amf), taste and quality (fmk, knobs, shitshow, ffs), setup, game rendering and images.",
+      "version": "2.0.0"
     }
   ]
 }

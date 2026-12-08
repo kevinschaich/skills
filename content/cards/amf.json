@@ -1,0 +1,29 @@
+{
+ "name": "amf",
+ "title": "Run While I Sleep",
+ "oneLiner": "Turns a batch of work into verified goals and finishes them unattended, then hands you a short morning report with proof.",
+ "when": "Right before you step away for the night or a long stretch, with a pile of prompts or one outcome you want all green when you're back.",
+ "why": "Left alone, agents stop early and call a config edit done, keep stopping to ask permission, or go silent so you can't tell what's happening. A yes/no finish line it can check itself, standing permissions and a fixed reporting rhythm remove every reason to stop or ask. Asking for what it could not verify stops it from overclaiming.",
+ "steps": [
+  "Turns each prompt into a goal with a yes/no check Claude can run itself",
+  "Sets permissions, hard prohibitions (no force-push, no deleting data), a spending or time cap and a reporting rhythm",
+  "Posts one status and ETA, arms a watchdog so it can't stop early, then goes quiet",
+  "Works each goal to a passing check, unblocking itself and building missing tools instead of asking",
+  "Ends with a morning report: each goal done or not with proof, what it couldn't verify, and what needs you"
+ ],
+ "examples": [
+  {
+   "quote": "don't bother me, unblock yourself when you get blocked, i want to come back to this tomorrow morning all green. if you need a tool that doesn't exist, create it, reload, then use the tool.",
+   "context": "Handing off a migration of every app to workflows before stepping away for about 6 hours, with a demo the next day."
+  },
+  {
+   "quote": "What \"done\" means: after one restart of Claude, the tool `outpost_whoami` answers with my email, in every Claude I use on this Mac",
+   "context": "A setup task across several Claude apps, where one observable check proved success everywhere."
+  },
+  {
+   "quote": "going to bed. i expect 100% coverage and accuracy with verified checkmarks on every park … status & eta one last time then i dont want any updates at all till its done",
+   "context": "An overnight data-verification run: one last status, then silence, and a report of only the differences."
+  }
+ ],
+ "tweet": "Before I walk away from Claude I give it four things: a yes/no definition of done (\"tool X answers correctly in every app after a restart\"), permission to build whatever tools it needs, a reporting cadence (\"one ETA, then silence\"), and a final report of what it couldn't verify."
+}

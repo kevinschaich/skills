@@ -1,0 +1,25 @@
+{
+ "name": "scroll-the-fuck-up",
+ "title": "Scroll up",
+ "oneLiner": "Makes Claude reread everything you've said, list your requirements and decisions, flag what it dropped, and carry on in line with them.",
+ "when": "When the agent forgets a requirement, asks something you already answered, or drifts from the transcript or earlier chat the work started from.",
+ "why": "Agents weigh the last few turns and lose what was settled earlier, so they re-ask, redo research and contradict past decisions. Long design loops drift because each round is compared only to the one before. Rereading the raw source in full brings back the reasons, not just the conclusions.",
+ "steps": [
+  "Rereads the whole conversation from message one, plus any past chat, transcript or doc you point at",
+  "Lists every requirement, decision and preference, quoted with where it came from",
+  "Flags what was dropped, contradicted, weakened or asked twice",
+  "Proposes fixes and lets you cut anything out of scope",
+  "Continues the work in line with the list"
+ ],
+ "examples": [
+  {
+   "quote": "ok. and now going back to granola convo what are we missing, what important points are not included from our chat",
+   "context": "After many design rounds on a roadmap diagram, a gap check against the original meeting transcript."
+  },
+  {
+   "quote": "we had a very similar conversation to this within the last week. Can you find it? … read the entire chat (just messages) to catch up and see what we discussed and why we're interested in changing it",
+   "context": "An app redesign where the first excerpts Claude found didn't carry the why."
+  }
+ ],
+ "tweet": "When an agent forgets what you said, don't repeat yourself. /scroll-the-fuck-up makes it reread the whole chat and the transcript you started from, list every requirement and decision, flag what it dropped or re-asked, then keep going. Long design loops drift; the source catches it."
+}

@@ -1,0 +1,32 @@
+{
+    "name": "skills",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=24"
+    },
+    "scripts": {
+        "data": "bun scripts/build-data.ts",
+        "dev": "bun scripts/build-data.ts && vite",
+        "build": "bun scripts/build-data.ts && tsc --noEmit && vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@kevinschaich/components": "^0.8.2",
+        "lucide-react": "^1.89.0",
+        "motion": "^15.0.2",
+        "react": "19",
+        "react-dom": "19"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.3.5",
+        "@types/bun": "^1.4.5",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
+        "@vitejs/plugin-react": "^6.3.1",
+        "marked": "^18.4.1",
+        "tailwindcss": "^4.3.5",
+        "typescript": "7.0.2",
+        "vite": "^8.4.2"
+    }
+}

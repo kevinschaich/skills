@@ -1,7 +1,11 @@
 {
-  "slug": "skills",
-  "name": "Skills",
-  "tagline": "Proven routines for Claude to decide, finish and polish",
-  "demo": false,
-  "icon": "wand-sparkles"
+    "slug": "skills",
+    "name": "Skills",
+    "tagline": "What 3 years and thousands of chats taught me about working with Claude",
+    "icon": "wand-sparkles",
+    "typeset": {
+        "heading": "Instrument Serif",
+        "body": "Public Sans",
+        "mono": "JetBrains Mono"
+    }
 }

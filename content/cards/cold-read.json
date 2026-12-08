@@ -1,0 +1,29 @@
+{
+ "name": "cold-read",
+ "title": "Fresh Eyes",
+ "oneLiner": "Briefs a brand-new agent, or another model, with only the target, the hard constraints and one line per dead end. No old code, no favored approach.",
+ "when": "When the same problem has failed a few times and the AI keeps nudging its own draft instead of rethinking it.",
+ "why": "An agent that has failed keeps circling its own dead ends and reads new evidence through old guesses. A normal handoff passes that bias on with the old method and data. A cold brief keeps the lesson (\"X didn't work\") and drops the anchor, so you get a real second opinion.",
+ "steps": [
+  "Calls the stall and scopes it to the whole problem or one stuck piece",
+  "Writes the target as a number or outcome, plus the hard constraints",
+  "Lists each dead end as one line under \"What didn't work\"",
+  "Strips old code, measurements, theories and any favored approach",
+  "Launches a brand-new agent, optionally on another model or effort, or hands you the prompt"
+ ],
+ "examples": [
+  {
+   "quote": "don't include your measurements or any of your methodology on the last attempt, and actually move it into what didn't work as a short bullet. i don't want you to poison the context in that session too",
+   "context": "Editing a Claude-written handoff prompt after a stalled session, before moving the problem to Fable 5.2 on high effort."
+  },
+  {
+   "quote": "we tried a bunch of different things. you should ignore all of them and break down what is slow and why. we should be able to get this to ~5% cpu when idle easily",
+   "context": "Restarting a CPU-usage investigation on Studio with a clean slate and a numeric target."
+  },
+  {
+   "quote": "have it look at what's possible in MCP server via tools, and then write a script completely from scratch. don't have it look at our existing script. send it to a brand new subagent on fable 5.2 medium effort with no pre-existing context.",
+   "context": "Claude kept making small edits to an eval script, so a full rewrite went to a fresh subagent, then a high-effort refinement pass."
+  }
+ ],
+ "tweet": "When an AI is stuck, don't hand the next agent your history. Give it a target number, the hard constraints and one line per dead end. No old code, no old measurements, no favorite approach. Bring old method into the next agent and you get the old dead ends back."
+}

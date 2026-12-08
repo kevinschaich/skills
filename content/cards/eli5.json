@@ -1,0 +1,29 @@
+{
+ "name": "eli5",
+ "title": "Explain it simply",
+ "oneLiner": "Plain-language answer first, one analogy, jargon defined in passing, then the one decision you actually need to make.",
+ "when": "When an explanation didn't land, when the AI contradicted itself, or before you say \"build it\" on a plan you couldn't explain back.",
+ "why": "AIs answer confusion with longer, more confident explanations full of jargon, and contradictions, scope creep and arbitrary thresholds hide inside them. You nod along and approve a plan nobody checked. Forcing plain language and a playback puts the confusion on the table before any code exists.",
+ "steps": [
+  "Settles any contradiction you quoted instead of defending both sides",
+  "Gives the plain answer in 1-3 sentences, plus one concrete analogy",
+  "Defines unavoidable jargon in passing and justifies every magic number",
+  "Marks your own playback right or wrong, line by line",
+  "Ends with one decision, keeping your A vs. B framing, then stops"
+ ],
+ "examples": [
+  {
+   "quote": "I don't understand. you said that claude code did Local git through Bash but you also said it doesn't get a token and we shouldn't do that for outpost",
+   "context": "He quotes two of the AI's claims back at it during a repo-tooling redesign. The AI split git into local commands that hold no token and server tools that do."
+  },
+  {
+   "quote": "Am i understanding correctly here … Hyperframes = renders CSS animations on html elements via gsap in a browser, and essentially screen records the result",
+   "context": "He writes out his own model of two rendering tools before choosing an architecture, and told the AI \"stop being pedantic\" when it nitpicked the wording."
+  },
+  {
+   "quote": "so this thing would do … replace usb transfer (one-to-one swap in) … it can be toggled on/off (default off, label experimental, dev only) … <600 new lines of code … ?",
+   "context": "He plays a planned native rewrite back as a checklist and has the AI confirm or reject each line, which led to a smaller, isolated, opt-in design."
+  }
+ ],
+ "tweet": "Rule for coding agents: never approve a plan you can't explain back. Say \"I don't understand\", quote its contradictions (\"you said X but also Y\"), and demand the plain version plus one analogy. Then play it back as a checklist ending in \"?\" and make it mark each line."
+}

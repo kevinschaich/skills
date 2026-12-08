@@ -1,1 +1,6 @@
 .DS_Store
+node_modules/
+dist/
+*.tsbuildinfo
+# Built from skills/ and content/ on every dev and build
+public/data/

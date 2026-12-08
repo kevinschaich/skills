@@ -1,0 +1,33 @@
+{
+ "name": "handoff",
+ "title": "Handoff doc",
+ "oneLiner": "Merges every scattered plan into one dated HANDOFF.md in the repo and gives you a restart prompt, so the next session picks up cleanly.",
+ "when": "When context is 60-80% full, at the end of the day, or before switching models or surfaces or handing work to another agent.",
+ "why": "Compaction and fresh sessions quietly drop rules, rationale and settled decisions, so the next agent re-argues closed questions, follows an old plan, or treats last week's facts as current. A canonical file with \"do not reopen\" reasons and a dated warning fixes that, and the evidence-then-wait gate proves the agent read the plan before anything destructive runs.",
+ "steps": [
+  "Finds every plan, prompt and handoff doc and checks repo state",
+  "Rewrites one HANDOFF.md from scratch with fixed sections and a dated stale-facts warning",
+  "Deletes or redirects the stale docs it replaced",
+  "Re-reads it as a fresh agent and fills the gaps, then commits",
+  "Outputs a one-line resume prompt, or a gated brief that demands file:line evidence and waits for your go"
+ ],
+ "examples": [
+  {
+   "quote": "82% context. update our doc and give me a new prompt for after compaction",
+   "context": "Partway through a long repo rebuild. From then on, every new session opened with \"Read docs/rebuild.md and continue with the next stage.\""
+  },
+  {
+   "quote": "Before writing any code, reply with: 1. the exact list of what Phase 0 deletes, with file:line evidence that each item is unused or legacy … Then wait for my go.",
+   "context": "A gated handoff for a big refactor. The agent has to prove dead-code claims against real lines before deleting anything."
+  },
+  {
+   "quote": "Do not reopen these; they are in the plan with their reasons.",
+   "context": "Quoted from the fixed-section brief that opened each day of a multi-day infrastructure migration."
+  },
+  {
+   "quote": "The plan's facts were true on 2026-12-02. Sizes, versions and what is running will drift. Re-check anything you are about to act on.",
+   "context": "The dated stale-facts warning from the same daily migration brief."
+  }
+ ],
+ "tweet": "At ~70% context, have the AI rewrite one HANDOFF.md: state, rules, \"do not reopen\" decisions with reasons, dead ends, what will bite you, dated \"true on X, pull and re-check.\" Next session: \"Follow it exactly. Before any code, reply with file:line evidence, then wait for my go.\""
+}
