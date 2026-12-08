@@ -1,8 +1,11 @@
 {
   "name": "kevinschaich-skills",
-  "version": "1.4.0",
-  "description": "Kevin Schaich's personal Claude Code skills: skills for deciding, finishing work, game rendering and visuals.",
-  "author": { "name": "Kevin Schaich", "url": "https://github.com/kevinschaich" },
+  "version": "2.0.0",
+  "description": "Kevin Schaich's Claude skills: straight answers (tldr, bs, eli5), building (osha, speedrun), getting unstuck (handoff, cold-read, nuke, cagematch, amf), taste and quality (fmk, knobs, shitshow, ffs), setup, game rendering and images.",
+  "author": {
+    "name": "Kevin Schaich",
+    "url": "https://github.com/kevinschaich"
+  },
   "repository": "https://github.com/kevinschaich/skills",
   "license": "MIT",
   "skills": "./skills/"
