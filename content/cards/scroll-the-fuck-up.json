@@ -21,8 +21,5 @@
    "context": "An app redesign where the first excerpts Claude found didn't carry the why."
   }
  ],
- "builtFrom": [
-  "Read what I already said"
- ],
  "tweet": "When an agent forgets what you said, don't repeat yourself. /scroll-the-fuck-up makes it reread the whole chat and the transcript you started from, list every requirement and decision, flag what it dropped or re-asked, then keep going. Long design loops drift; the source catches it."
 }

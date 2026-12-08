@@ -26,8 +26,5 @@
    "context": "He cut the requirements list down in steps to a generic two-sentence question, and kept checking it still said what he meant."
   }
  ],
- "builtFrom": [
-  "Recap my asks"
- ],
  "tweet": "Agents answer \"did you do the 5 things?\" with 6 paragraphs. /tldr: one line per ask, marked done / in progress / not done / blocked with evidence, done only if verified. Then just the questions it needs answered, with options. Nothing else."
 }

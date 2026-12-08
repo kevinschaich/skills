@@ -18,7 +18,6 @@ type Card = {
     why: string
     steps: string[]
     examples: { quote: string; context: string }[]
-    builtFrom: string[]
     tweet: string
 }
 
@@ -41,7 +40,8 @@ const other = []
 for (const dir of readdirSync('skills').sort()) {
     const file = `skills/${dir}/SKILL.md`
     if (!existsSync(file)) continue
-    const { name, description } = frontmatter(await Bun.file(file).text(), file)
+    const skillMd = await Bun.file(file).text()
+    const { name, description } = frontmatter(skillMd, file)
     if (name !== dir) throw new Error(`${file} is named "${name}", not "${dir}"`)
     const cardFile = `content/cards/${name}.json`
     if (!existsSync(cardFile)) {
@@ -51,7 +51,7 @@ for (const dir of readdirSync('skills').sort()) {
     const card: Card = await Bun.file(cardFile).json()
     if (card.name !== name) throw new Error(`${cardFile} is for "${card.name}", not "${name}"`)
     if (!card.examples?.length || !card.steps?.length) throw new Error(`${cardFile} needs examples and steps`)
-    featured.push({ ...card, description, usage: usage[name] ?? 0 })
+    featured.push({ ...card, description, skillMd, usage: usage[name] ?? 0 })
 }
 for (const card of readdirSync('content/cards')) {
     if (!existsSync(`skills/${card.replace(/\.json$/, '')}/SKILL.md`)) throw new Error(`content/cards/${card} has no skill in skills/`)

@@ -34,11 +34,5 @@
    "context": "Setting up a hub monorepo so every repo points at one hosted rulebook."
   }
  ],
- "builtFrom": [
-  "Make it a rule",
-  "Save as a skill",
-  "One rule for all",
-  "One AGENTS.md"
- ],
  "tweet": "Second time you correct your AI, make it permanent. One measurable line (\"all tests <1s\") in the file every agent loads, or a pre-commit hook. Then prove it: have the agent push a file that breaks the rule and watch it get blocked."
 }

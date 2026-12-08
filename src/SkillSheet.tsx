@@ -101,21 +101,16 @@ export function SkillSheet({ skill, skills, onOpen, onClose }: { skill: Skill | 
                         </Block>
 
                         <Block label="The skill">
-                            <a href={github} target="_blank" rel="noopener" className="group block rounded-lg border border-white/8 bg-background/70 p-4 transition hover:border-white/20">
-                                <span className={`${TYPE.mono} flex items-center justify-between gap-3 text-muted-foreground group-hover:text-foreground`}>
-                                    kevinschaich/skills · skills/{skill.name}/SKILL.md <ExternalLink className="size-3.5 shrink-0" />
-                                </span>
-                                <p className="mt-3 text-sm leading-relaxed text-foreground/85 text-pretty">{skill.description}</p>
-                            </a>
-                        </Block>
-
-                        <Block label="Built from">
-                            <div className="flex flex-wrap gap-2">
-                                {skill.builtFrom.map(b => (
-                                    <span key={b} className="rounded-full border border-white/10 px-3 py-1 text-xs text-muted-foreground">
-                                        {b}
-                                    </span>
-                                ))}
+                            <div className="rounded-lg border border-white/8 bg-background/70">
+                                <div className="flex items-center justify-between gap-3 border-b border-white/8 px-4 py-2">
+                                    <a href={github} target="_blank" rel="noopener" className={`${TYPE.mono} flex min-w-0 items-center gap-1.5 truncate text-muted-foreground hover:text-foreground`}>
+                                        skills/{skill.name}/SKILL.md <ExternalLink className="size-3.5 shrink-0" />
+                                    </a>
+                                    <button type="button" onClick={() => copy('skill', skill.skillMd)} className="flex shrink-0 items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground">
+                                        {copied === 'skill' ? <Check className="size-3.5" /> : <Copy className="size-3.5" />} {copied === 'skill' ? 'Copied' : 'Copy'}
+                                    </button>
+                                </div>
+                                <pre className="overflow-x-auto p-4 font-mono text-xs leading-relaxed whitespace-pre-wrap text-foreground/80">{skill.skillMd}</pre>
                             </div>
                         </Block>
 

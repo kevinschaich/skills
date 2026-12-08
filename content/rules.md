@@ -19,9 +19,6 @@ Standing rules for every session. Paste into `~/.claude/CLAUDE.md` (all projects
 - When you diagnose something, say what would prove you wrong, and check that first.
 - Before building something that probably exists (an algorithm, a library, a template, a vendor feature), look for it. Cite what you found.
 
-## Safety
-- Originals are read-only. Experiments go in a new folder, a branch or a suffixed copy, and anything bold waits for a commit or milestone you can roll back to.
-- Never delete data, force-push or rewrite history without asking. If something unexpected happens, stop and report it.
 
 ## Doing it yourself
 - Automate every step you can before handing anything to me, including the ones you think you can't. If you need access (a key, a token, a config file), ask for it with the exact rules you'll follow.

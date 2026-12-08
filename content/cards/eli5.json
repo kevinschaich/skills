@@ -25,8 +25,5 @@
    "context": "He plays a planned native rewrite back as a checklist and has the AI confirm or reject each line, which led to a smaller, isolated, opt-in design."
   }
  ],
- "builtFrom": [
-  "Explain it simply"
- ],
  "tweet": "Rule for coding agents: never approve a plan you can't explain back. Say \"I don't understand\", quote its contradictions (\"you said X but also Y\"), and demand the plain version plus one analogy. Then play it back as a checklist ending in \"?\" and make it mark each line."
 }

@@ -34,9 +34,5 @@
    "context": "Choosing a workflow engine. Hard filters up front plus one-line rejections cut the shortlist down to two."
   }
  ],
- "builtFrom": [
-  "Second opinion",
-  "Fan out agents"
- ],
  "tweet": "Don't ask one model. Send the same neutral brief to 3-5 agents, Claude, Codex, Gemini, one angle each. Kill any answer with a named bug, merge the best parts, say who caught what. Mine caught a fallback that silently returned false and a deprecated key. Stop after 2 rounds."
 }

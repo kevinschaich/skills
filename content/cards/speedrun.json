@@ -1,30 +1,29 @@
 {
-  "name": "speedrun",
-  "title": "Let me try it",
-  "oneLiner": "Gets you to something you can actually use or test as fast as possible, cuts everything that slows that down, and lists what it deferred.",
-  "when": "When you want to try the thing yourself now, and the agent is busy running the full test suite after a 5-line change, chasing side problems or asking questions you already answered.",
-  "why": "Agents treat more checking and more thoroughness as always better. They rerun every test, wander into problems nobody mentioned, wait on slow gates and reopen settled decisions, and all of it keeps you from getting your hands on the thing.",
-  "steps": [
-    "Names the usable state you'll get, in one line",
-    "Takes the smallest change that gets there, and defers side work",
-    "Runs only the targeted checks, and times and speeds up slow steps",
-    "Raises a question only when it blocks, and never reopens a settled one",
-    "Hands over exact steps to try it, plus what was skipped and deferred"
-  ],
-  "examples": [
-    {
-      "quote": "do (1) now. no tests for apps or outpost. stop asking.",
-      "context": "Claude kept reopening approvals, permissions and testing during an app build. The decision was labeled settled, saved to memory and the handoff file, and carried through later compactions as a standing rule."
-    },
-    {
-      "quote": "what is taking so long in this \"test, only green then push\" thing can we speed it up please. it takes like a minute and a half",
-      "context": "The guarded push gate was slowing every change. The agent timed each stage and ran the test files in parallel, which brought it to about 10 seconds while keeping the gate."
-    },
-    {
-      "quote": "Ask me the open questions in the plan's \"Still open\" table when they start to block you, not all at once.",
-      "context": "A multi-part infra plan. When questions did come up, he answered the numbered list in one terse message, one line per item."
-    }
-  ],
-  "builtFrom": ["Stay in your lane"],
-  "tweet": "/speedrun: get me to something I can actually try, fast. Smallest change, targeted tests only, 5s test timeouts, slow gates timed and sped up (mine went 90s to 10s). Then: exact steps to try it, and a list of what it deferred until after I've tested. Settled means stop asking."
+ "name": "speedrun",
+ "title": "Let me try it",
+ "oneLiner": "Gets you to something you can actually use or test as fast as possible, cuts everything that slows that down, and lists what it deferred.",
+ "when": "When you want to try the thing yourself now, and the agent is busy running the full test suite after a 5-line change, chasing side problems or asking questions you already answered.",
+ "why": "Agents treat more checking and more thoroughness as always better. They rerun every test, wander into problems nobody mentioned, wait on slow gates and reopen settled decisions, and all of it keeps you from getting your hands on the thing.",
+ "steps": [
+  "Names the usable state you'll get, in one line",
+  "Takes the smallest change that gets there, and defers side work",
+  "Runs only the targeted checks, and times and speeds up slow steps",
+  "Raises a question only when it blocks, and never reopens a settled one",
+  "Hands over exact steps to try it, plus what was skipped and deferred"
+ ],
+ "examples": [
+  {
+   "quote": "do (1) now. no tests for apps or outpost. stop asking.",
+   "context": "Claude kept reopening approvals, permissions and testing during an app build. The decision was labeled settled, saved to memory and the handoff file, and carried through later compactions as a standing rule."
+  },
+  {
+   "quote": "what is taking so long in this \"test, only green then push\" thing can we speed it up please. it takes like a minute and a half",
+   "context": "The guarded push gate was slowing every change. The agent timed each stage and ran the test files in parallel, which brought it to about 10 seconds while keeping the gate."
+  },
+  {
+   "quote": "Ask me the open questions in the plan's \"Still open\" table when they start to block you, not all at once.",
+   "context": "A multi-part infra plan. When questions did come up, he answered the numbered list in one terse message, one line per item."
+  }
+ ],
+ "tweet": "/speedrun: get me to something I can actually try, fast. Smallest change, targeted tests only, 5s test timeouts, slow gates timed and sped up (mine went 90s to 10s). Then: exact steps to try it, and a list of what it deferred until after I've tested. Settled means stop asking."
 }

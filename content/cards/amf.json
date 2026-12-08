@@ -25,9 +25,5 @@
    "context": "An overnight data-verification run: one last status, then silence, and a report of only the differences."
   }
  ],
- "builtFrom": [
-  "Run while I sleep",
-  "goal"
- ],
  "tweet": "Before I walk away from Claude I give it four things: a yes/no definition of done (\"tool X answers correctly in every app after a restart\"), permission to build whatever tools it needs, a reporting cadence (\"one ETA, then silence\"), and a final report of what it couldn't verify."
 }

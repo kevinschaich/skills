@@ -1,39 +1,34 @@
 {
-  "name": "shitshow",
-  "title": "Fix the shitshow",
-  "oneLiner": "Polish an interface against the best real product in its category until every page and state holds up and Claude can honestly say it's proud of it.",
-  "when": "The app works but you wouldn't put it on your public site or charge for it, and you're tired of pointing out one ugly thing at a time.",
-  "why": "Models call work done after one screenshot, patch only the instance you pointed at, and claim it \"matches Final Cut\" from memory. This makes a real product the spec, looks at every state, fixes whole patterns in shared components, and audits each parity claim against evidence before it answers \"are you proud of this?\"",
-  "steps": [
-    "Names the best products in the category (with /prior-art if the bar isn't obvious), pulls real screenshots and writes down their conventions",
-    "Seeds every state and screenshots every page and overlay in both themes at three sizes",
-    "Critiques each shot against a fixed checklist, then groups findings into patterns and fixes each once in a shared component",
-    "Re-shoots everything, grades itself A-F, and repeats for at least three passes until a pass finds nothing",
-    "Audits every \"matches X\" claim in a table with evidence and reverts what was invented",
-    "Reports what it checked, what's unverified and the gap left, and answers \"would I ship this?\""
-  ],
-  "examples": [
-    {
-      "quote": "you're proud of it NOW? every single element in every tab in every state? it's ready for the app store? people would pay $200 and be in awe of how intuitive & beautiful it is? It's on the level of polish as Apple Final Cut Pro, Davinci Resolve, Adobe Premiere Pro?\nSo why are we still chatting?",
-      "context": "Repeated across an hour of polishing a desktop video app; the loop became this skill."
-    },
-    {
-      "quote": "are these all actually based on claude's behavior? … kill everything that doesn't match claude",
-      "context": "A parity audit on an agent platform; only 3 changes really matched Claude, and every other divergence was reverted."
-    },
-    {
-      "quote": "look at everything in the sidebar under the \"outpost\" section and take screenshots of all of them. we're still lacking consistency. some tables are in a card, some are out... figure out what works best where and repeat it in other places, make components where they're useful, deduplicate stuff",
-      "context": "During an app rebuild; it produced shared Table, Facts, Panel, Setup and Scroll components."
-    },
-    {
-      "quote": "there's only 6? is that exhaustive?",
-      "context": "After one connector's token-refresh bug was patched, turning it into a fix for every OAuth connector."
-    }
-  ],
-  "builtFrom": [
-    "Are you proud of this?",
-    "Copy the best",
-    "Fix it everywhere"
-  ],
-  "tweet": "Ask your AI: \"Are you proud of this? Every element, every state? Is it Final Cut level?\" Then make it prove it: real screenshots of the best app as the spec, every page shot, fixes in shared components, and a table checking each \"matches X\". Mine admitted only 3 did."
+ "name": "shitshow",
+ "title": "Fix the shitshow",
+ "oneLiner": "Polish an interface against the best real product in its category until every page and state holds up and Claude can honestly say it's proud of it.",
+ "when": "The app works but you wouldn't put it on your public site or charge for it, and you're tired of pointing out one ugly thing at a time.",
+ "why": "Models call work done after one screenshot, patch only the instance you pointed at, and claim it \"matches Final Cut\" from memory. This makes a real product the spec, looks at every state, fixes whole patterns in shared components, and audits each parity claim against evidence before it answers \"are you proud of this?\"",
+ "steps": [
+  "Names the best products in the category (with /prior-art if the bar isn't obvious), pulls real screenshots and writes down their conventions",
+  "Seeds every state and screenshots every page and overlay in both themes at three sizes",
+  "Critiques each shot against a fixed checklist, then groups findings into patterns and fixes each once in a shared component",
+  "Re-shoots everything, grades itself A-F, and repeats for at least three passes until a pass finds nothing",
+  "Audits every \"matches X\" claim in a table with evidence and reverts what was invented",
+  "Reports what it checked, what's unverified and the gap left, and answers \"would I ship this?\""
+ ],
+ "examples": [
+  {
+   "quote": "you're proud of it NOW? every single element in every tab in every state? it's ready for the app store? people would pay $200 and be in awe of how intuitive & beautiful it is? It's on the level of polish as Apple Final Cut Pro, Davinci Resolve, Adobe Premiere Pro?\nSo why are we still chatting?",
+   "context": "Repeated across an hour of polishing a desktop video app; the loop became this skill."
+  },
+  {
+   "quote": "are these all actually based on claude's behavior? … kill everything that doesn't match claude",
+   "context": "A parity audit on an agent platform; only 3 changes really matched Claude, and every other divergence was reverted."
+  },
+  {
+   "quote": "look at everything in the sidebar under the \"outpost\" section and take screenshots of all of them. we're still lacking consistency. some tables are in a card, some are out... figure out what works best where and repeat it in other places, make components where they're useful, deduplicate stuff",
+   "context": "During an app rebuild; it produced shared Table, Facts, Panel, Setup and Scroll components."
+  },
+  {
+   "quote": "there's only 6? is that exhaustive?",
+   "context": "After one connector's token-refresh bug was patched, turning it into a fix for every OAuth connector."
+  }
+ ],
+ "tweet": "Ask your AI: \"Are you proud of this? Every element, every state? Is it Final Cut level?\" Then make it prove it: real screenshots of the best app as the spec, every page shot, fixes in shared components, and a table checking each \"matches X\". Mine admitted only 3 did."
 }

@@ -29,9 +29,5 @@
    "context": "The dated stale-facts warning from the same daily migration brief."
   }
  ],
- "builtFrom": [
-  "Handoff doc",
-  "Handoff docs and gated takeover briefs that outlive the context window"
- ],
  "tweet": "At ~70% context, have the AI rewrite one HANDOFF.md: state, rules, \"do not reopen\" decisions with reasons, dead ends, what will bite you, dated \"true on X, pull and re-check.\" Next session: \"Follow it exactly. Before any code, reply with file:line evidence, then wait for my go.\""
 }

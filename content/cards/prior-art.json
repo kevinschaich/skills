@@ -1,30 +1,29 @@
 {
-  "name": "prior-art",
-  "title": "Look it up first",
-  "oneLiner": "Finds the best existing algorithms, projects, templates, docs and products before anything gets invented, cites them, and says whether to reuse or build.",
-  "when": "When the AI's home-made fix has failed twice, or before it builds something that probably already exists, adopts a framework or quotes an exact spec from memory.",
-  "why": "Left alone, an AI invents a formula and keeps tweaking its numbers round after round without checking how the problem is usually solved. It also quotes specs from memory that may be out of date, and rebuilds things your tools already include.",
-  "steps": [
-    "Restates the problem in the field's own terms",
-    "Sets a quality bar, like 1k+ stars or official sources only, and a time limit",
-    "Checks your current stack and official templates, then searches outward",
-    "Cites a source for every number and reads what it will rely on",
-    "Recommends adopt, adapt or build, with reasons"
-  ],
-  "examples": [
-    {
-      "quote": "it's better, but it's still not good. can you look up some real algorithms for both zebras, focus peaking instead of guessing?",
-      "context": "Darkgrade Studio: several rounds of hand-tuned focus peaking kept failing on real camera frames. After this prompt Claude read darktable's source."
-    },
-    {
-      "quote": "maybe it's possible to find an example app that's open source that does this. >1k stars minimum don't base ours off crap",
-      "context": "An architecture decision where he set a quality bar for which open-source projects count as precedent."
-    },
-    {
-      "quote": "do a few web searches first and see where we're reinventing the wheel or a very lightweight alternative exists or is included in the tooling we're already using (e.g. Docker, Slack Bolt, 1password, etc)",
-      "context": "Outpost architecture refactor: research came before any plan, and he then challenged the suggestions using his own domain knowledge."
-    }
-  ],
-  "builtFrom": ["Look it up first"],
-  "tweet": "When an AI's home-made heuristic fails twice, stop tuning. \"Look up real algorithms instead of guessing.\" \"Find an open-source example, >1k stars minimum.\" It read darktable's source and fixed what rounds of tweaking couldn't. Same for specs: search, don't recall."
+ "name": "prior-art",
+ "title": "Look it up first",
+ "oneLiner": "Finds the best existing algorithms, projects, templates, docs and products before anything gets invented, cites them, and says whether to reuse or build.",
+ "when": "When the AI's home-made fix has failed twice, or before it builds something that probably already exists, adopts a framework or quotes an exact spec from memory.",
+ "why": "Left alone, an AI invents a formula and keeps tweaking its numbers round after round without checking how the problem is usually solved. It also quotes specs from memory that may be out of date, and rebuilds things your tools already include.",
+ "steps": [
+  "Restates the problem in the field's own terms",
+  "Sets a quality bar, like 1k+ stars or official sources only, and a time limit",
+  "Checks your current stack and official templates, then searches outward",
+  "Cites a source for every number and reads what it will rely on",
+  "Recommends adopt, adapt or build, with reasons"
+ ],
+ "examples": [
+  {
+   "quote": "it's better, but it's still not good. can you look up some real algorithms for both zebras, focus peaking instead of guessing?",
+   "context": "Darkgrade Studio: several rounds of hand-tuned focus peaking kept failing on real camera frames. After this prompt Claude read darktable's source."
+  },
+  {
+   "quote": "maybe it's possible to find an example app that's open source that does this. >1k stars minimum don't base ours off crap",
+   "context": "An architecture decision where he set a quality bar for which open-source projects count as precedent."
+  },
+  {
+   "quote": "do a few web searches first and see where we're reinventing the wheel or a very lightweight alternative exists or is included in the tooling we're already using (e.g. Docker, Slack Bolt, 1password, etc)",
+   "context": "Outpost architecture refactor: research came before any plan, and he then challenged the suggestions using his own domain knowledge."
+  }
+ ],
+ "tweet": "When an AI's home-made heuristic fails twice, stop tuning. \"Look up real algorithms instead of guessing.\" \"Find an open-source example, >1k stars minimum.\" It read darktable's source and fixed what rounds of tweaking couldn't. Same for specs: search, don't recall."
 }

@@ -20,9 +20,9 @@ Vite + React + TypeScript + Tailwind 4 + bun, UI from `@kevinschaich/components`
 
 - `scripts/build-data.ts` builds `public/data/skills.json` (git-ignored) from `skills/*/SKILL.md` on every
   `bun dev` and `bun run build`, so the site always matches the skills: names and descriptions come from each
-  skill's frontmatter, and the site links to the skill on GitHub rather than copying it.
+  skill's frontmatter, and an open skill shows its SKILL.md exactly as it is in the repo, with a link to it on GitHub.
 - `content/cards/<name>.json` features a skill: `title`, `oneLiner`, `when`, `why`, `steps`, `examples` (verbatim
-  quotes from real chats), `builtFrom`, `tweet`. A skill without a card is listed under "Also in the plugin". The
+  quotes from real chats), `tweet`. A skill without a card is listed under "Also in the plugin". The
   build fails if a card has no skill or a skill's `name` differs from its folder.
 - `content/rules.md` is the CLAUDE.md block, `content/habits.json` the habits, `content/usage.json` roughly how
   many of the source chats each skill's habit came up in.

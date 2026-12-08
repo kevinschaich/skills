@@ -8,9 +8,9 @@ export type Skill = {
     why: string
     steps: string[]
     examples: { quote: string; context: string }[]
-    builtFrom: string[]
     tweet: string
     description: string
+    skillMd: string
     usage: number
 }
 export type Habit = { title: string; blurb: string; from: string[]; quote: string }

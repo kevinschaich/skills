@@ -1,37 +1,33 @@
 {
-  "name": "fmk",
-  "title": "Fuck, marry, kill",
-  "oneLiner": "Decide anything taste-driven by elimination: kill bad options, marry a base, steal traits, freeze each choice and narrow until it's right.",
-  "when": "You can't write down what you want but you'll know it when you see it: a logo, a name, a landing page, a data model, a color that keeps coming out wrong.",
-  "why": "Ask an AI for \"a logo\" or \"a name\" and you get the average of everything it has seen. Killing options with one-word reasons pushes it off the generic middle and turns your taste into rules it keeps. Fine continuous values go to /knobs, where your eye sets the exact numbers.",
-  "steps": [
-    "Lists the dimensions to decide, broad to fine, and for names asks for a taste brief: liked and hated references, competitors, the real rules",
-    "Shows 3-8 sharply different, concrete options in one card each",
-    "You reply in shorthand like \"K:C venn diagram · M:E · F:D no ring\"; every kill reason becomes a standing rule",
-    "Freezes each dimension as it settles and narrows to the next, finer one, handing exact colors and spacing to /knobs",
-    "Builds the real thing and ends with a Taste Wrapped card of what died and why"
-  ],
-  "examples": [
-    {
-      "quote": "K:C venn diagram · M:E · F:D no ring",
-      "context": "A spoof-logo concept round; the stolen trait \"no ring\" carried forward as a rule for every later option."
-    },
-    {
-      "quote": "K:C startup, D tech bro, E bridal, F terminal · M:A · F:B didone drama",
-      "context": "A later typography round for the same logo, after \"freeze F\" locked the previous dimension."
-    },
-    {
-      "quote": "My favorites so far are Lightrig, Aperture, Motionlab, Spool, Lenslayer.\n\nLet's avoid any that just attach -cam onto the end of an existing word. 10 more.",
-      "context": "The naming loop after each batch: list the keepers, ban one new pattern, ask for the next round."
-    },
-    {
-      "quote": "Brand names I LIKE include\nYouTube - completely made up but has become ubiquitous because of its popularity",
-      "context": "The start of a naming taste brief that also listed hated patterns, competitors and a domain budget."
-    }
-  ],
-  "builtFrom": [
-    "Fuck-marry-kill",
-    "Name it"
-  ],
-  "tweet": "Stop writing specs for taste calls. Have the AI show 6 wildly different options and reply \"K:C venn diagram · M:E · F:D no ring\". Every kill reason becomes a rule it never breaks again. For names, start with brands you like and why, then \"10 more\" until one sticks."
+ "name": "fmk",
+ "title": "Fuck, marry, kill",
+ "oneLiner": "Decide anything taste-driven by elimination: kill bad options, marry a base, steal traits, freeze each choice and narrow until it's right.",
+ "when": "You can't write down what you want but you'll know it when you see it: a logo, a name, a landing page, a data model, a color that keeps coming out wrong.",
+ "why": "Ask an AI for \"a logo\" or \"a name\" and you get the average of everything it has seen. Killing options with one-word reasons pushes it off the generic middle and turns your taste into rules it keeps. Fine continuous values go to /knobs, where your eye sets the exact numbers.",
+ "steps": [
+  "Lists the dimensions to decide, broad to fine, and for names asks for a taste brief: liked and hated references, competitors, the real rules",
+  "Shows 3-8 sharply different, concrete options in one card each",
+  "You reply in shorthand like \"K:C venn diagram · M:E · F:D no ring\"; every kill reason becomes a standing rule",
+  "Freezes each dimension as it settles and narrows to the next, finer one, handing exact colors and spacing to /knobs",
+  "Builds the real thing and ends with a Taste Wrapped card of what died and why"
+ ],
+ "examples": [
+  {
+   "quote": "K:C venn diagram · M:E · F:D no ring",
+   "context": "A spoof-logo concept round; the stolen trait \"no ring\" carried forward as a rule for every later option."
+  },
+  {
+   "quote": "K:C startup, D tech bro, E bridal, F terminal · M:A · F:B didone drama",
+   "context": "A later typography round for the same logo, after \"freeze F\" locked the previous dimension."
+  },
+  {
+   "quote": "My favorites so far are Lightrig, Aperture, Motionlab, Spool, Lenslayer.\n\nLet's avoid any that just attach -cam onto the end of an existing word. 10 more.",
+   "context": "The naming loop after each batch: list the keepers, ban one new pattern, ask for the next round."
+  },
+  {
+   "quote": "Brand names I LIKE include\nYouTube - completely made up but has become ubiquitous because of its popularity",
+   "context": "The start of a naming taste brief that also listed hated patterns, competitors and a domain budget."
+  }
+ ],
+ "tweet": "Stop writing specs for taste calls. Have the AI show 6 wildly different options and reply \"K:C venn diagram · M:E · F:D no ring\". Every kill reason becomes a rule it never breaks again. For names, start with brands you like and why, then \"10 more\" until one sticks."
 }
