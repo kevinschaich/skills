@@ -31,38 +31,6 @@ html {
     animation: rise 0.35s ease-out both;
 }
 
-/* Prose inside an open note: tighter than an article, in step with the page. */
-.note-prose :where(p, ul, ol) {
-    margin: 0 0 0.75em;
-}
-.note-prose :where(ul, ol) {
-    padding-left: 1.2em;
-}
-.note-prose ul {
-    list-style: disc;
-}
-.note-prose ol {
-    list-style: decimal;
-}
-.note-prose li {
-    margin: 0.25em 0;
-}
-.note-prose li > ul,
-.note-prose li > ol {
-    margin-top: 0.25em;
-}
-.note-prose code {
-    font-family: var(--font-mono);
-    font-size: 0.85em;
-    padding: 0.1em 0.35em;
-    border-radius: 0.3em;
-    background: oklch(1 0 0 / 0.07);
-}
-.note-prose strong {
-    color: var(--foreground);
-    font-weight: 600;
-}
-
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
