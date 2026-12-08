@@ -152,17 +152,19 @@ function Notebook({ data }: { data: Data }) {
                         </a>
                     ))}
                 </nav>
-                <div className="mt-auto hidden items-center justify-between gap-3 lg:flex">
+                <div className="mt-auto hidden lg:block">
                     <Byline repo={REPO} />
-                    <DataSources sources={SOURCES} />
                 </div>
             </aside>
 
             <main className="flex min-w-0 flex-col gap-14 px-5 pt-4 pb-16 sm:px-8 lg:px-12 lg:pt-10">
                 <section className="flex flex-col gap-5" aria-label="Find a skill">
-                    <label htmlFor="ask" className={TYPE.section}>
-                        What’s going wrong?
-                    </label>
+                    <div className="flex max-w-3xl items-center justify-between gap-3">
+                        <label htmlFor="ask" className={TYPE.section}>
+                            What’s going wrong?
+                        </label>
+                        <DataSources sources={SOURCES} />
+                    </div>
                     <div className="relative max-w-3xl">
                         <Search className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted-foreground" />
                         <Input
@@ -242,7 +244,7 @@ function Notebook({ data }: { data: Data }) {
                     <SectionHead mark="§" title="Rules for CLAUDE.md" blurb="The one-liners that don’t need a skill. Paste them once and every session follows them." />
                     <div className="max-w-4xl">
                         <CopyBlock id="rules" text={data.rules.md} copied={copied} copy={copy}>
-                            <div className={`note-prose ruled px-5 py-5 pr-24 text-sm leading-relaxed text-foreground/85 [&_h2]:mt-5 [&_h2]:mb-2 [&_h2]:font-heading [&_h2]:text-lg [&_h2]:text-foreground [&_h2:first-child]:mt-0`} dangerouslySetInnerHTML={{ __html: data.rules.html }} />
+                            <div className="typeset typeset-kevinschaich px-5 py-5 pr-24" dangerouslySetInnerHTML={{ __html: data.rules.html }} />
                         </CopyBlock>
                         <p className="mt-2 text-xs text-muted-foreground">
                             Paste into <span className="font-mono">~/.claude/CLAUDE.md</span> for every project, or a repo’s <span className="font-mono">AGENTS.md</span>.
@@ -292,9 +294,8 @@ function Notebook({ data }: { data: Data }) {
                     </div>
                 </section>
 
-                <footer className="flex items-center justify-between gap-3 lg:hidden">
+                <footer className="lg:hidden">
                     <Byline repo={REPO} />
-                    <DataSources sources={SOURCES} />
                 </footer>
             </main>
 
