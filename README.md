@@ -77,3 +77,9 @@ Or as a Claude Code plugin:
 /plugin marketplace add kevinschaich/skills
 /plugin install kevinschaich-skills@kevinschaich-skills
 ```
+
+Or as a Grok Build plugin (it reads the same manifest):
+
+```bash
+grok plugin install kevinschaich/skills --trust
+```

@@ -21,6 +21,7 @@ const SOURCES: DataSource[] = [
 
 const INSTALL = [
     { label: 'Claude Code', cmd: '/plugin marketplace add kevinschaich/skills\n/plugin install kevinschaich-skills@kevinschaich-skills' },
+    { label: 'Grok Build', cmd: 'grok plugin install kevinschaich/skills --trust' },
     { label: 'Any agent, with the skills CLI', cmd: 'npx skills add kevinschaich/skills' },
 ]
 
